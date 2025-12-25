@@ -1,0 +1,292 @@
+{
+    "countries": [
+      {
+        "id": "ba",
+        "name": "Bosnia and Herzegovina",
+        "code": "BA",
+        "flagEmoji": "🇧🇦"
+      },
+      {
+        "id": "us",
+        "name": "United States",
+        "code": "US",
+        "flagEmoji": "🇺🇸"
+      },
+      {
+        "id": "gb",
+        "name": "United Kingdom",
+        "code": "GB",
+        "flagEmoji": "🇬🇧"
+      },
+      {
+        "id": "de",
+        "name": "Germany",
+        "code": "DE",
+        "flagEmoji": "🇩🇪"
+      },
+      {
+        "id": "fr",
+        "name": "France",
+        "code": "FR",
+        "flagEmoji": "🇫🇷"
+      },
+      {
+        "id": "es",
+        "name": "Spain",
+        "code": "ES",
+        "flagEmoji": "🇪🇸"
+      },
+      {
+        "id": "it",
+        "name": "Italy",
+        "code": "IT",
+        "flagEmoji": "🇮🇹"
+      },
+      {
+        "id": "hr",
+        "name": "Croatia",
+        "code": "HR",
+        "flagEmoji": "🇭🇷"
+      },
+      {
+        "id": "rs",
+        "name": "Serbia",
+        "code": "RS",
+        "flagEmoji": "🇷🇸"
+      },
+      {
+        "id": "ca",
+        "name": "Canada",
+        "code": "CA",
+        "flagEmoji": "🇨🇦"
+      },
+      {
+        "id": "au",
+        "name": "Australia",
+        "code": "AU",
+        "flagEmoji": "🇦🇺"
+      },
+      {
+        "id": "jp",
+        "name": "Japan",
+        "code": "JP",
+        "flagEmoji": "🇯🇵"
+      },
+      {
+        "id": "br",
+        "name": "Brazil",
+        "code": "BR",
+        "flagEmoji": "🇧🇷"
+      }
+    ],
+    "stations": [
+      {
+        "id": "ba_bh_radio1",
+        "name": "BH Radio 1",
+        "countryCode": "BA",
+        "streamUrl": "https://stream.bhrt.ba:8443/bhradio1.mp3",
+        "description": "Radio Televizija Bosne i Hercegovine - Javni servis",
+        "website": "https://www.bhrt.ba"
+      },
+      {
+        "id": "ba_radio_sarajevo",
+        "name": "Radio Sarajevo",
+        "countryCode": "BA",
+        "streamUrl": "https://stream.radiosarajevo.ba/radio/8000/radiosarajevo128.mp3",
+        "description": "Radio Sarajevo - Muzika i vijesti",
+        "website": "https://www.radiosarajevo.ba"
+      },
+      {
+        "id": "ba_big_radio",
+        "name": "Big Radio",
+        "countryCode": "BA",
+        "streamUrl": "http://31.147.20.155:8002/big1",
+        "description": "Big Radio - Pop i rock muzika",
+        "website": "https://www.bigradio.ba"
+      },
+      {
+        "id": "ba_radio_kalman",
+        "name": "Radio Kalman",
+        "countryCode": "BA",
+        "streamUrl": "https://stream.radiokalman.ba:8443/kalman",
+        "description": "Radio Kalman Sarajevo",
+        "website": "https://www.radiokalman.ba"
+      },
+      {
+        "id": "ba_radio_bir",
+        "name": "Radio BIR",
+        "countryCode": "BA",
+        "streamUrl": "https://stream.radiobir.ba:8443/bir",
+        "description": "Radio BIR - Bosanska muzika",
+        "website": "https://www.radiobir.ba"
+      },
+      {
+        "id": "ba_federalni_radio",
+        "name": "Federalni Radio",
+        "countryCode": "BA",
+        "streamUrl": "https://stream.federalniradio.ba:8443/federalni",
+        "description": "Federalni Radio - Vijesti i muzika",
+        "website": "https://www.federalniradio.ba"
+      },
+      {
+        "id": "ba_radio_herceg_bosne",
+        "name": "Radio Herceg Bosne",
+        "countryCode": "BA",
+        "streamUrl": "https://stream.rtvhb.ba:8443/rhb",
+        "description": "Radio Herceg Bosne - Hrvatski program",
+        "website": "https://www.rtvhb.ba"
+      },
+      {
+        "id": "hr_hrvatski_radio1",
+        "name": "Hrvatski Radio 1",
+        "countryCode": "HR",
+        "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/PROGRAM1AAC.aac",
+        "description": "Croatian Radio 1 - National Radio",
+        "website": "https://radio.hrt.hr"
+      },
+      {
+        "id": "hr_otvoreni_radio",
+        "name": "Otvoreni Radio",
+        "countryCode": "HR",
+        "streamUrl": "https://stream.otvoreni.hr/otvoreni",
+        "description": "Otvoreni Radio - Zagreb",
+        "website": "https://www.otvoreni.hr"
+      },
+      {
+        "id": "rs_radio_beograd1",
+        "name": "Radio Beograd 1",
+        "countryCode": "RS",
+        "streamUrl": "https://rtsradio-live.morescreens.com/RTS_2_001/playlist.m3u8",
+        "description": "Radio Beograd 1 - RTS",
+        "website": "https://www.rts.rs"
+      },
+      {
+        "id": "rs_radio_s",
+        "name": "Radio S",
+        "countryCode": "RS",
+        "streamUrl": "https://stream.radios.rs:9000/radios",
+        "description": "Radio S - Beograd",
+        "website": "https://www.radios.rs"
+      },
+      {
+        "id": "us_npr",
+        "name": "NPR News",
+        "countryCode": "US",
+        "streamUrl": "https://npr-ice.streamguys1.com/live.mp3",
+        "description": "National Public Radio - News and Talk",
+        "website": "https://www.npr.org"
+      },
+      {
+        "id": "us_kexp",
+        "name": "KEXP 90.3 FM",
+        "countryCode": "US",
+        "streamUrl": "https://kexp-mp3-128.streamguys1.com/kexp128.mp3",
+        "description": "Seattle - Alternative Music",
+        "website": "https://www.kexp.org"
+      },
+      {
+        "id": "gb_bbc1",
+        "name": "BBC Radio 1",
+        "countryCode": "GB",
+        "streamUrl": "http://stream.live.vc.bbcmedia.co.uk/bbc_radio_one",
+        "description": "BBC Radio 1 - Pop Music",
+        "website": "https://www.bbc.co.uk/radio1"
+      },
+      {
+        "id": "gb_bbc4",
+        "name": "BBC Radio 4",
+        "countryCode": "GB",
+        "streamUrl": "http://stream.live.vc.bbcmedia.co.uk/bbc_radio_fourfm",
+        "description": "BBC Radio 4 - News and Talk",
+        "website": "https://www.bbc.co.uk/radio4"
+      },
+      {
+        "id": "gb_bbc6",
+        "name": "BBC Radio 6 Music",
+        "countryCode": "GB",
+        "streamUrl": "http://stream.live.vc.bbcmedia.co.uk/bbc_6music",
+        "description": "BBC 6 Music - Alternative and Indie",
+        "website": "https://www.bbc.co.uk/6music"
+      },
+      {
+        "id": "de_dlf",
+        "name": "Deutschlandfunk",
+        "countryCode": "DE",
+        "streamUrl": "https://st01.sslstream.dlf.de/dlf/01/128/mp3/stream.mp3",
+        "description": "German Public Radio - News",
+        "website": "https://www.deutschlandfunk.de"
+      },
+      {
+        "id": "de_swr3",
+        "name": "SWR3",
+        "countryCode": "DE",
+        "streamUrl": "https://swr-swr3-live.cast.addradio.de/swr/swr3/live/mp3/128/stream.mp3",
+        "description": "Pop and Rock Music",
+        "website": "https://www.swr3.de"
+      },
+      {
+        "id": "fr_franceinfo",
+        "name": "France Info",
+        "countryCode": "FR",
+        "streamUrl": "https://icecast.radiofrance.fr/franceinfo-midfi.mp3",
+        "description": "French News Radio",
+        "website": "https://www.francetvinfo.fr"
+      },
+      {
+        "id": "fr_fip",
+        "name": "FIP Radio",
+        "countryCode": "FR",
+        "streamUrl": "https://icecast.radiofrance.fr/fip-midfi.mp3",
+        "description": "Eclectic Music",
+        "website": "https://www.fip.fr"
+      },
+      {
+        "id": "es_rne1",
+        "name": "RNE Radio 1",
+        "countryCode": "ES",
+        "streamUrl": "https://rtvelivestream.akamaized.net/rne_r1_main.mp3",
+        "description": "Spanish National Radio",
+        "website": "https://www.rtve.es/radio/radio-nacional"
+      },
+      {
+        "id": "it_rai1",
+        "name": "RAI Radio 1",
+        "countryCode": "IT",
+        "streamUrl": "https://icestreaming.rai.it/1.mp3",
+        "description": "Italian National Radio",
+        "website": "https://www.raiplayradio.it/radio1"
+      },
+      {
+        "id": "ca_cbc1",
+        "name": "CBC Radio One",
+        "countryCode": "CA",
+        "streamUrl": "https://cbcliveradio-lh.akamaihd.net/i/CBCR1_TOR@118420/master.m3u8",
+        "description": "Canadian Public Radio",
+        "website": "https://www.cbc.ca/radio/r1"
+      },
+      {
+        "id": "au_abc",
+        "name": "ABC Radio National",
+        "countryCode": "AU",
+        "streamUrl": "https://live-radio01.mediahubaustralia.com/2RNW/mp3/",
+        "description": "Australian Public Radio",
+        "website": "https://www.abc.net.au/radionational"
+      },
+      {
+        "id": "jp_nhk",
+        "name": "NHK World Radio",
+        "countryCode": "JP",
+        "streamUrl": "https://nhkworld.webcdn.stream.ne.jp/www11/radiojapan/all/263943/live.m3u8",
+        "description": "Japanese International Radio",
+        "website": "https://www3.nhk.or.jp/nhkworld"
+      },
+      {
+        "id": "br_jovempan",
+        "name": "Jovem Pan",
+        "countryCode": "BR",
+        "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/JOVEMPANSP.mp3",
+        "description": "Brazilian News and Talk",
+        "website": "https://jovempan.com.br"
+      }
+    ]
+  }
